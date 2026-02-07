@@ -32,5 +32,3 @@ export const fetchCommentsApi = async (postId: number) => {
   const response = await api.get<Comment[]>(`/posts/${postId}/comments`);
   return response.data;
 };
-
-export default api;
