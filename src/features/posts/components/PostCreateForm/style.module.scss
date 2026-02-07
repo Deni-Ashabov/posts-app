@@ -1,0 +1,63 @@
+.button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.createForm {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #fafafa;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s;
+
+  &:focus {
+    border-color: #3b82f6;
+  }
+}
+
+.textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.button {
+  padding: 6px 12px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid transparent;
+  cursor: pointer;
+  background-color: #3b82f6;
+  color: #fff;
+
+  &:hover {
+    background-color: #2563eb;
+  }
+}
+
+.buttonSecondary {
+  background-color: #e5e7eb;
+  color: #111827;
+
+  &:hover {
+    background-color: #d1d5db;
+  }
+}

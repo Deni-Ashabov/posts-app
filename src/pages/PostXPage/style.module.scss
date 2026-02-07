@@ -1,0 +1,80 @@
+.page {
+  padding: 24px 0;
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #222;
+  }
+
+  p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #444;
+    margin-bottom: 1rem;
+  }
+
+  .loading {
+    color: #888;
+    font-style: italic;
+  }
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.titleInput {
+  font-size: 2rem;
+  font-weight: bold;
+  width: 100%;
+  border: 1px solid #ddd;
+  padding: 0.4rem 0.6rem;
+}
+
+.bodyTextarea {
+  width: 100%;
+  min-height: 120px;
+  margin-top: 1rem;
+  padding: 0.6rem;
+  font-size: 1rem;
+  border: 1px solid #ddd;
+  resize: vertical;
+}
+
+.button {
+  padding: 0.4rem 0.8rem;
+  border: none;
+  background: #3b82f6;
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.buttonSecondary {
+  background: #e5e7eb;
+  color: #111;
+}
+
+.buttonDanger {
+  background: #ef4444;
+  color: white;
+}
+
+.loading {
+  color: #888;
+  font-style: italic;
+}
+
+.comments {
+  list-style: none;
+  padding: 0;
+}
